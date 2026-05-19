@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff5ff"/><stop offset="1" stop-color="#dbf7e7"/></linearGradient></defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="130" y="320" width="940" height="340" rx="24" fill="#195877"/>
+  <g fill="#6ecb8f">
+    <rect x="180" y="360" width="240" height="120" rx="8"/><rect x="450" y="360" width="240" height="120" rx="8"/><rect x="720" y="360" width="240" height="120" rx="8"/>
+    <rect x="180" y="510" width="240" height="120" rx="8"/><rect x="450" y="510" width="240" height="120" rx="8"/><rect x="720" y="510" width="240" height="120" rx="8"/>
+  </g>
+  <circle cx="980" cy="160" r="80" fill="#1f8a5b"/>
+  <text x="80" y="160" font-family="Montserrat, sans-serif" font-size="56" font-weight="700" fill="#114b68">Energia Solar</text>
+</svg>
